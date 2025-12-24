@@ -1,0 +1,72 @@
+[
+    {
+        "stratigraphy_value": "Archean",
+        "stratigraphy_name": "太古宇",
+        "description": "地球历史上最早的地质时代，约40-25亿年前"
+    },
+    {
+        "stratigraphy_value": "Proterozoic",
+        "stratigraphy_name": "元古宇",
+        "description": "地质年代中的一个时期，约25亿-5.41亿年前"
+    },
+    {
+        "stratigraphy_value": "Cambrian",
+        "stratigraphy_name": "寒武系",
+        "description": "古生代的第一个纪，约5.41-4.85亿年前"
+    },
+    {
+        "stratigraphy_value": "Ordovician",
+        "stratigraphy_name": "奥陶系",
+        "description": "古生代的第二个纪，约4.85-4.44亿年前"
+    },
+    {
+        "stratigraphy_value": "Silurian",
+        "stratigraphy_name": "志留系",
+        "description": "古生代的第三个纪，约4.44-4.19亿年前"
+    },
+    {
+        "stratigraphy_value": "Devonian",
+        "stratigraphy_name": "泥盆系",
+        "description": "古生代的第四个纪，约4.19-3.59亿年前"
+    },
+    {
+        "stratigraphy_value": "Carboniferous",
+        "stratigraphy_name": "石炭系",
+        "description": "古生代的第五个纪，约3.59-2.99亿年前"
+    },
+    {
+        "stratigraphy_value": "Permian",
+        "stratigraphy_name": "二叠系",
+        "description": "古生代的最后一个纪，约2.99-2.52亿年前"
+    },
+    {
+        "stratigraphy_value": "Triassic",
+        "stratigraphy_name": "三叠系",
+        "description": "中生代的第一个纪，约2.52-2.01亿年前"
+    },
+    {
+        "stratigraphy_value": "Jurassic",
+        "stratigraphy_name": "侏罗系",
+        "description": "中生代的第二个纪，约2.01-1.45亿年前"
+    },
+    {
+        "stratigraphy_value": "Cretaceous",
+        "stratigraphy_name": "白垩系",
+        "description": "中生代的最后一个纪，约1.45-0.66亿年前"
+    },
+    {
+        "stratigraphy_value": "Paleogene",
+        "stratigraphy_name": "古近系",
+        "description": "新生代的第一个纪，约66-23百万年前"
+    },
+    {
+        "stratigraphy_value": "Neogene",
+        "stratigraphy_name": "新近系",
+        "description": "新生代的第二个纪，约23-2.6百万年前"
+    },
+    {
+        "stratigraphy_value": "Quaternary",
+        "stratigraphy_name": "第四系",
+        "description": "新生代的最后一个纪，约2.6百万年前至今"
+    }
+]

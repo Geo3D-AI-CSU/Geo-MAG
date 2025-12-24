@@ -1,0 +1,47 @@
+[
+    {
+        "magmatic_value": "Granite",
+        "magmatic_name": "花岗岩",
+        "description": "一种常见的深成酸性火成岩，主要由石英、长石和云母组成"
+    },
+    {
+        "magmatic_value": "Granodiorite",
+        "magmatic_name": "花岗闪长岩",
+        "description": "一种中酸性深成火成岩，成分介于花岗岩和闪长岩之间"
+    },
+    {
+        "magmatic_value": "Diorite",
+        "magmatic_name": "闪长岩",
+        "description": "一种中性深成火成岩，主要由斜长石和角闪石组成"
+    },
+    {
+        "magmatic_value": "Gabbro",
+        "magmatic_name": "辉长岩",
+        "description": "一种基性深成火成岩，主要由辉石和斜长石组成"
+    },
+    {
+        "magmatic_value": "Peridotite",
+        "magmatic_name": "橄榄岩",
+        "description": "一种超基性火成岩，主要由橄榄石和辉石组成"
+    },
+    {
+        "magmatic_value": "Rhyolite",
+        "magmatic_name": "流纹岩",
+        "description": "一种酸性喷出火成岩，成分与花岗岩相似"
+    },
+    {
+        "magmatic_value": "Andesite",
+        "magmatic_name": "安山岩",
+        "description": "一种中性喷出火成岩，成分与闪长岩相似"
+    },
+    {
+        "magmatic_value": "Basalt",
+        "magmatic_name": "玄武岩",
+        "description": "一种基性喷出火成岩，成分与辉长岩相似"
+    },
+    {
+        "magmatic_value": "Dolerite",
+        "magmatic_name": "辉绿岩",
+        "description": "一种基性浅成火成岩，成分与玄武岩相似但结晶较细"
+    }
+]

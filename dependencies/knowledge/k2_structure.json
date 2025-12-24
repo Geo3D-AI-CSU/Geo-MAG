@@ -1,0 +1,47 @@
+[
+    {
+        "structure_value": "Fault",
+        "structure_name": "normal fault",
+        "description": "A fault where the hanging wall moves down relative to the footwall"
+    },
+    {
+        "structure_value": "Fault",
+        "structure_name": "reverse fault",
+        "description": "A fault where the hanging wall moves up relative to the footwall"
+    },
+    {
+        "structure_value": "Fault",
+        "structure_name": "strike-slip fault",
+        "description": "A fault where the movement is predominantly horizontal along the fault plane"
+    },
+    {
+        "structure_value": "Fold",
+        "structure_name": "anticline",
+        "description": "An upward fold in rock layers that forms an arch shape"
+    },
+    {
+        "structure_value": "Fold",
+        "structure_name": "syncline",
+        "description": "A downward fold in rock layers that forms a trough shape"
+    },
+    {
+        "structure_value": "Foliation",
+        "structure_name": "schistosity",
+        "description": "A type of foliation characterized by the parallel arrangement of platy minerals"
+    },
+    {
+        "structure_value": "Foliation",
+        "structure_name": "slaty cleavage",
+        "description": "A type of foliation that allows slate to be split into thin sheets"
+    },
+    {
+        "structure_value": "Lineation",
+        "structure_name": "mineral lineation",
+        "description": "A linear fabric element in rock consisting of aligned minerals"
+    },
+    {
+        "structure_value": "Lineation",
+        "structure_name": "stretching lineation",
+        "description": "A linear fabric formed by the stretching of rock particles during deformation"
+    }
+]

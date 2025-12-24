@@ -1,0 +1,929 @@
+{
+    "date": "20250928",
+    "name": "沟里地质矿产",
+    "version": "v1.0",
+    "source": "local",
+    "size": {
+        "width": 9430,
+        "height": 7038
+    }, 
+    "regions": {
+        "title": [
+            [
+                4241,
+                54,
+                5740,
+                532
+            ]
+        ],
+        "main_map": [
+            [
+                2231,
+                542,
+                7767,
+                5152
+            ]
+        ],
+        "legend": [
+            [
+                7823,
+                571,
+                9301,
+                4965
+            ]
+        ],
+        "scale": [
+            [
+                4682,
+                5209,
+                5352,
+                5358
+            ]
+        ],
+        "index_map": [
+            [
+                2321,
+                295,
+                2776,
+                560
+            ]
+        ],
+        "cross_section": [
+            [
+                2765,
+                5515,
+                7295,
+                6954
+            ],
+            [
+                237,
+                5407,
+                1965,
+                6771
+            ]
+        ],
+        "stratigraphic_column": [
+            [
+                43,
+                661,
+                2120,
+                2503
+            ]
+        ],
+        "others": [
+            [
+                6221,
+                5160,
+                7752,
+                5393
+            ],
+            [
+                223,
+                3413,
+                1959,
+                4945
+            ],
+            [
+                2311,
+                5162,
+                4136,
+                5395
+            ],
+            [
+                8136,
+                6064,
+                9240,
+                6725
+            ]
+        ]
+    },
+    "legend": {
+        "0": {
+            "color_bndbox": [
+                7927,
+                3712,
+                8066,
+                3804
+            ],
+            "text_bndbox": [
+                8113,
+                3711,
+                8326,
+                3802
+            ],
+            "color": [
+                102,
+                229,
+                152
+            ],
+            "color_name": "Medium Aquamarine",
+            "text": "灰绿色辉绿岩",
+            "area": 6.1e-05,
+            "lithology": "侵入岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#66E598"
+        },
+        "1": {
+            "color_bndbox": [
+                7925,
+                3359,
+                8069,
+                3454
+            ],
+            "text_bndbox": [
+                8115,
+                3360,
+                8292,
+                3454
+            ],
+            "color": [
+                247,
+                191,
+                255
+            ],
+            "color_name": "Pink",
+            "text": "灰色闪长岩",
+            "area": 0.043355,
+            "lithology": "侵入岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#F7BFFF"
+        },
+        "2": {
+            "color_bndbox": [
+                7925,
+                3245,
+                8069,
+                3341
+            ],
+            "text_bndbox": [
+                8109,
+                3245,
+                8393,
+                3341
+            ],
+            "color": [
+                239,
+                136,
+                254
+            ],
+            "color_name": "Pink",
+            "text": "浅灰色斜长花岗岩",
+            "area": 0.043196,
+            "lithology": "侵入岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#EF88FE"
+        },
+        "3": {
+            "color_bndbox": [
+                7925,
+                3129,
+                8069,
+                3225
+            ],
+            "text_bndbox": [
+                8106,
+                3130,
+                8390,
+                3226
+            ],
+            "color": [
+                255,
+                175,
+                164
+            ],
+            "color_name": "Pink",
+            "text": "浅灰色二长花岗岩",
+            "area": 0.049526,
+            "lithology": "侵入岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFAFA4"
+        },
+        "4": {
+            "color_bndbox": [
+                7925,
+                3476,
+                8069,
+                3571
+            ],
+            "text_bndbox": [
+                8110,
+                3476,
+                8217,
+                3571
+            ],
+            "color": [
+                175,
+                136,
+                255
+            ],
+            "color_name": "Light Blue",
+            "text": "蛇纹岩",
+            "area": 0.000401,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#AF88FF"
+        },
+        "5": {
+            "color_bndbox": [
+                7927,
+                2733,
+                8069,
+                2828
+            ],
+            "text_bndbox": [
+                8128,
+                2734,
+                8660,
+                2830
+            ],
+            "color": [
+                255,
+                227,
+                215
+            ],
+            "color_name": "Pink",
+            "text": "深灰色斜长角闪岩夹浅灰色片麻岩",
+            "area": 0.024851,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFE3D7"
+        },
+        "6": {
+            "color_bndbox": [
+                8762,
+                1061,
+                8902,
+                1149
+            ],
+            "text_bndbox": [
+                8949,
+                1062,
+                9269,
+                1149
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "同位素地质年龄数值\n同位素测定方法",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "7": {
+            "color_bndbox": [
+                8764,
+                1171,
+                8903,
+                1260
+            ],
+            "text_bndbox": [
+                8952,
+                1172,
+                9058,
+                1260
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "百万年",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "8": {
+            "color_bndbox": [
+                7933,
+                4737,
+                8075,
+                4830
+            ],
+            "text_bndbox": [
+                8124,
+                4736,
+                8265,
+                4829
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "片理产状",
+            "area": 0,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "9": {
+            "color_bndbox": [
+                7926,
+                3592,
+                8070,
+                3688
+            ],
+            "text_bndbox": [
+                8114,
+                3593,
+                8398,
+                3688
+            ],
+            "color": [
+                248,
+                163,
+                255
+            ],
+            "color_name": "Pink",
+            "text": "浅灰色花岗闪长岩",
+            "area": 0.197877,
+            "lithology": "侵入岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#F8A3FF"
+        },
+        "10": {
+            "color_bndbox": [
+                8764,
+                1282,
+                8904,
+                1374
+            ],
+            "text_bndbox": [
+                8949,
+                1283,
+                9055,
+                1374
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "铜矿点",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "11": {
+            "color_bndbox": [
+                8761,
+                953,
+                8903,
+                1041
+            ],
+            "text_bndbox": [
+                8950,
+                954,
+                9163,
+                1040
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "同位素地质年龄样采集地点",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "12": {
+            "color_bndbox": [
+                8759,
+                841,
+                8905,
+                935
+            ],
+            "text_bndbox": [
+                8952,
+                841,
+                9269,
+                935
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "图切剖面位置及编号",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "13": {
+            "color_bndbox": [
+                7929,
+                4126,
+                8072,
+                4217
+            ],
+            "text_bndbox": [
+                8111,
+                4126,
+                8324,
+                4219
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "性质不明断层",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "14": {
+            "color_bndbox": [
+                7927,
+                950,
+                8073,
+                1044
+            ],
+            "text_bndbox": [
+                8141,
+                950,
+                8389,
+                1044
+            ],
+            "color": [
+                255,
+                255,
+                229
+            ],
+            "color_name": "White",
+            "text": "冰川沉积块碎石",
+            "area": 0.026994,
+            "lithology": "沉积岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFE5"
+        },
+        "15": {
+            "color_bndbox": [
+                7933,
+                4629,
+                8076,
+                4719
+            ],
+            "text_bndbox": [
+                8122,
+                4629,
+                8264,
+                4718
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "岩层产状",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "16": {
+            "color_bndbox": [
+                7933,
+                4849,
+                8074,
+                4941
+            ],
+            "text_bndbox": [
+                8124,
+                4848,
+                8300,
+                4942
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "片麻理产状",
+            "area": 0,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "17": {
+            "color_bndbox": [
+                7928,
+                4236,
+                8073,
+                4329
+            ],
+            "text_bndbox": [
+                8118,
+                4236,
+                8259,
+                4330
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "断层角砾",
+            "area": 0,
+            "lithology": "沉积岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "18": {
+            "color_bndbox": [
+                7926,
+                2626,
+                8068,
+                2718
+            ],
+            "text_bndbox": [
+                8129,
+                2626,
+                8377,
+                2717
+            ],
+            "color": [
+                255,
+                247,
+                228
+            ],
+            "color_name": "White",
+            "text": "墨绿色角闪片岩",
+            "area": 0.054393,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFF7E4"
+        },
+        "19": {
+            "color_bndbox": [
+                7929,
+                4021,
+                8070,
+                4112
+            ],
+            "text_bndbox": [
+                8111,
+                4020,
+                8218,
+                4111
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "逆断層",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "20": {
+            "color_bndbox": [
+                7928,
+                3912,
+                8070,
+                4004
+            ],
+            "text_bndbox": [
+                8111,
+                3912,
+                8217,
+                4004
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "正断層",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "21": {
+            "color_bndbox": [
+                7926,
+                1966,
+                8067,
+                2065
+            ],
+            "text_bndbox": [
+                8078,
+                1965,
+                8505,
+                2066
+            ],
+            "color": [
+                255,
+                237,
+                217
+            ],
+            "color_name": "White",
+            "text": "沟组 灰色中-薄层石灰岩",
+            "area": 0.005983,
+            "lithology": "喷发岩",
+            "stratigraphic_age": "太古宙",
+            "color_hex": "#FFEDD9"
+        },
+        "22": {
+            "color_bndbox": [
+                7926,
+                1858,
+                8064,
+                1949
+            ],
+            "text_bndbox": [
+                8074,
+                1857,
+                8465,
+                1949
+            ],
+            "color": [
+                255,
+                245,
+                235
+            ],
+            "color_name": "White",
+            "text": "温泉 灰绿色变质玄武岩",
+            "area": 0.026067,
+            "lithology": "喷发岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFF5EB"
+        },
+        "23": {
+            "color_bndbox": [
+                7927,
+                839,
+                8073,
+                932
+            ],
+            "text_bndbox": [
+                8142,
+                839,
+                8461,
+                931
+            ],
+            "color": [
+                254,
+                255,
+                239
+            ],
+            "color_name": "White",
+            "text": "冲洪积漂卵石及砂土",
+            "area": 0.146912,
+            "lithology": "沉积岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FEFFEF"
+        },
+        "24": {
+            "color_bndbox": [
+                7929,
+                4343,
+                8072,
+                4440
+            ],
+            "text_bndbox": [
+                8118,
+                4344,
+                8296,
+                4440
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "韧性剪切带",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        },
+        "25": {
+            "color_bndbox": [
+                7927,
+                2414,
+                8067,
+                2506
+            ],
+            "text_bndbox": [
+                8078,
+                2416,
+                8661,
+                2507
+            ],
+            "color": [
+                255,
+                241,
+                228
+            ],
+            "color_name": "White",
+            "text": "海\n> 浅灰-浅肉红色二长片麻岩，混合片麻岩\n杂",
+            "area": 0.018063,
+            "lithology": "沉积岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFF1E4"
+        },
+        "26": {
+            "color_bndbox": [
+                7926,
+                2521,
+                8068,
+                2611
+            ],
+            "text_bndbox": [
+                8087,
+                2520,
+                8483,
+                2611
+            ],
+            "color": [
+                255,
+                240,
+                224
+            ],
+            "color_name": "White",
+            "text": "岩浅灰-浅肉红色混合岩",
+            "area": 0.02161,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFF0E0"
+        },
+        "27": {
+            "color_bndbox": [
+                7926,
+                2307,
+                8067,
+                2400
+            ],
+            "text_bndbox": [
+                8087,
+                2310,
+                8519,
+                2400
+            ],
+            "color": [
+                255,
+                227,
+                206
+            ],
+            "color_name": "Pink",
+            "text": "苦浅灰色大理岩夹钙质片岩",
+            "area": 0.011448,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFE3CE"
+        },
+        "28": {
+            "color_bndbox": [
+                7930,
+                1178,
+                8071,
+                1276
+            ],
+            "text_bndbox": [
+                8074,
+                1161,
+                8687,
+                1275
+            ],
+            "color": [
+                135,
+                135,
+                135
+            ],
+            "color_name": "Gray",
+            "text": "洛哇组 浅灰色—灰绿色砾岩、砂砾岩、砂岩、板岩",
+            "area": 0.026681,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#878787"
+        },
+        "29": {
+            "color_bndbox": [
+                7925,
+                1650,
+                8071,
+                1836
+            ],
+            "text_bndbox": [
+                8078,
+                1648,
+                8600,
+                1828
+            ],
+            "color": [
+                255,
+                252,
+                247
+            ],
+            "color_name": "White",
+            "text": "银灰色千枚岩夹片理化灰岩\n\n灰绿色变质玄武岩",
+            "area": 0.013207,
+            "lithology": "变质岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFCF7"
+        },
+        "30": {
+            "color_bndbox": [
+                7928,
+                1398,
+                8066,
+                1550
+            ],
+            "text_bndbox": [
+                8077,
+                1397,
+                8695,
+                1595
+            ],
+            "color": [
+                191,
+                191,
+                191
+            ],
+            "color_name": "Light Blue",
+            "text": "拉郭勒组  \n灰色-深灰色变砂岩夹砂砾岩  \n\n灰绿色变质中基性火山岩夹片理化凝灰岩",
+            "area": 0.00641,
+            "lithology": "喷发岩",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#BFBFBF"
+        },
+        "31": {
+            "color_bndbox": [
+                7931,
+                4452,
+                8072,
+                4543
+            ],
+            "text_bndbox": [
+                8119,
+                4453,
+                8297,
+                4541
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ],
+            "color_name": "White",
+            "text": "岩浆蚀变带",
+            "area": 0,
+            "lithology": "unknown",
+            "stratigraphic_age": "unknown",
+            "color_hex": "#FFFFFF"
+        }
+    },
+    "information": {
+        "title": "Geologic and mineral resources map of Gouli Township, Sheet I47E003010",
+        "scale": [
+            1,
+            50000
+        ],
+        "longitude": [
+            "98°15'W",
+            "98°30'W"
+        ],
+        "latitude": [
+            "35°30'N",
+            "35°40'N"
+        ],
+        "connection": {
+            "NW": "47 E 002009",
+            "N": "I47 E 002010",
+            "NE": "I47 E 002011",
+            "W": "47 E 003009",
+            "E": "I47 E 003011",
+            "SW": "47 E 004009",
+            "S": "I47 E 004010",
+            "SE": "I47 E 004011",
+            "C": ""
+        }
+    },
+    "faults": null
+}

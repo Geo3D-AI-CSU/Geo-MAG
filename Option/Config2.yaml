@@ -1,0 +1,24 @@
+llm:
+  api_type: "open_llm" # or openai
+  base_url: 'https://yunwu.ai/v1'
+  model: "gpt-5-2025-08-07"
+  api_key: "sk-Ciu4pJ3MBKoXbVelyihI5DA3CPgJZCBPkHr2FIYzLSy64Ceq"
+
+embedding:
+  api_type: ""  # hf or  ollama / openai.
+  # base_url: "https://cfcus02.opapi.win/v1"  # or forward url / other llm url
+  api_key: "YOUR_API_KEY"
+  model: "YOURMODEL"
+  cache_dir: ""
+  dimensions: 1024
+  max_token_size: 8102
+  embed_batch_size: 128
+  embedding_func_max_async: 16
+ 
+data_root:  "YOUR_ROOT_DATA" # Root directory for data
+HF_ENDPOINT=https://hf-mirror.com
+
+
+working_dir: ./ # Result directory for the experiment
+exp_name:  # Experiment name
+# 
